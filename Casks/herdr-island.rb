@@ -1,6 +1,6 @@
 cask "herdr-island" do
-  version "0.3.4"
-  sha256 "fac6e968db89f90a28623c9a34833ecd826c3d5bfe70f88c479739033e975333"
+  version "0.4.0"
+  sha256 "d63633497fc57e961e9e23549027f623be29dd0f2964de6e7cd4ebdcea179414"
 
   url "https://github.com/arronKler/herdr-island/releases/download/v#{version}/HerdrIsland-#{version}.zip"
   name "Herdr Island"
